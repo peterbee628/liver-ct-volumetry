@@ -1,0 +1,63 @@
+{
+  "name": "UNIFESP steatosis logistic regression",
+  "label_definition": "liver attenuation < spleen attenuation (radiology resident ROI), non-contrast CT",
+  "features": [
+    "liver_hu_median",
+    "liver_hu_mean",
+    "liver_hu_p25",
+    "liver_hu_p75",
+    "liver_hu_std",
+    "spleen_hu_median",
+    "spleen_hu_mean",
+    "ls_diff",
+    "ls_ratio"
+  ],
+  "impute_median": [
+    44.0,
+    43.9,
+    31.0,
+    57.0,
+    19.8,
+    48.0,
+    47.85,
+    -4.0,
+    0.9182
+  ],
+  "scale_mean": [
+    41.1873,
+    41.049,
+    27.2876,
+    54.9299,
+    20.9982,
+    47.5944,
+    47.4883,
+    -6.4071,
+    0.8755
+  ],
+  "scale_std": [
+    16.8009,
+    16.5918,
+    18.0393,
+    16.4988,
+    6.577,
+    3.7157,
+    3.7455,
+    17.5838,
+    0.3725
+  ],
+  "coef": [
+    -1.02206,
+    -1.02105,
+    -0.79372,
+    -1.21539,
+    -0.54361,
+    0.20994,
+    -0.1961,
+    -1.02091,
+    -0.48961
+  ],
+  "intercept": 2.97071,
+  "cv_auc": 0.968,
+  "n_train_patients": 226,
+  "segmentation_mode": "normal"
+}

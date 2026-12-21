@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+work*/
+out/
+*.nii
+*.nii.gz
+*.dcm
+training/results*/
+*.zip
+.env
